@@ -1,0 +1,24 @@
+
+import './App.css'
+import Profile from './components/Profile'
+import UserContextProvider from './context/UserContextProvider'
+import Login from './components/Login'
+
+
+
+
+
+function App() {
+
+
+  return (
+    // <h1>Aayush is here</h1>
+    <UserContextProvider>
+  <h1>Aayush is here</h1>
+  <Login />
+  <Profile />
+     </UserContextProvider>
+  )
+}
+
+export default App
